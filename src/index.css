@@ -1,0 +1,325 @@
+/*body*/
+body {
+  font-family: 'M PLUS Rounded 1c', sans-serif;
+  background-color: hsl(150, 5%, 93%);
+  margin: 0;
+  padding: 0;
+}
+/*header*/
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: hsl(150, 5%, 93%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 30px 0px 0px 0px;
+}
+
+.main-logo {
+  background-image: url('/src/assets/header_logo.jpeg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100px;
+  width: 300px;
+  cursor: pointer;
+  margin: 0px 0px 0px 40px;
+  min-width: 150px;
+}
+.sections {
+  display: flex;
+  align-items: center;
+  width: 700px;
+  justify-content: center;
+}
+.sections nav {
+  justify-content: space-evenly;
+  display: flex;
+  width: 514px;
+}
+.sections nav a {
+  font-size: 22px;
+  font-weight: bold;
+  color: hsl(218, 35%, 20%);
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+/*footer*/
+.footer {
+  font-size: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100px;
+  background-color: hsla(218, 35%, 20%, 0.868);
+}
+.footer div {
+  width: fit-content;
+  height: fit-content;
+  cursor: pointer;
+  margin: 0px 30px 0px 0px;
+}
+/*portfolio*/
+.presentation {
+  margin: 200px 0px 10px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  transition: opacity 1s ease-in;
+}
+.typed-cursor {
+  font-size: 2rem;   /* make cursor bigger */
+  font-weight: bold; /* thicker cursor */
+  font-size: inherit;       /* same size as text */
+  line-height: inherit;     /* align with text */
+  vertical-align: baseline; /* keep it on the same line */
+}
+.text {
+  max-width: 400px;
+  margin: 0px 2vw 0px 0px;
+}
+.text h1 {
+  font-size: 39px;
+}
+.text p {
+  font-size: 23px;
+  font-weight: bold;
+}
+.portfolio-photo {
+  background-color: black;
+  background-image: url('src/assets/marouane_photo.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  height: 24.5vw;
+  width: 24.5vw;
+  border-radius: 50%;
+  margin: 0px 0px 0px 25px;
+  border: 7px solid hsl(218, 35%, 20%);
+  min-width: 350px;
+  min-height: 355px;
+  cursor: pointer;
+}
+.portfolio-photo:hover {
+  background-size: 35vw;
+  filter: saturate(0%);
+  transition: 1s ease;
+  background-repeat: repeat;
+}
+
+#projects {
+  padding: 30px 100px 0px 100px;
+}
+.projects-heading {
+  color: hsl(218, 35%, 20%);
+  font-size: 40px;
+  margin: 60px 0px 80px 0px;
+}
+.projectsList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+.project-container {
+  width: 400px;
+  height: 350px;
+  cursor: pointer;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.project-name {
+  height: 100%;
+  width: 100%;
+  color: hsl(150, 6%, 93%);
+  overflow: hidden;
+}
+.project-name:hover {
+  background-color: #0000006b;
+}
+.h600 {
+  background-size: 300px;
+}
+.h600:hover {
+  background-size: 400px;
+  transition: 0.5s ease;
+}
+.h800 {
+  background-size: 400px;
+}
+.h800:hover {
+  background-size: 500px;
+  transition: 0.5s ease;
+}
+
+/*about*/
+.about-container {
+  display: flex;
+  justify-content: center;
+  padding: 180px 100px 40px 100px;
+  gap: 20px;
+}
+.marouane-image {
+  background-image: url('src/assets/marouane_about_photo.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 500px;
+  width: 500px;
+  max-width: 500px;
+  max-height: 500px;
+  border: 1px solid;
+  border-radius: 3px;
+}
+.bio {
+  width: 65%;
+  font-size: 20px;
+}
+
+/*FastWeather*/
+.fastweather-page {
+  margin-top: 130px;
+}
+
+/*BrainTeaser*/
+.brainteaser-page {
+  margin-top: 130px;
+}
+
+/*ToDoList*/
+.todolist-page {
+  margin-top: 130px;
+}
+
+/*FastWeather page*/
+.fastweather-page {
+  display: grid;
+  justify-content: center;
+}
+.fastweather-page-title {
+  font-size: 70px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  margin: 0px 0px 55px 0;
+  background-color: #00ffdb3b;
+  width: 100vw;
+  height: 457px;
+  align-items: center;
+}
+.t1 {
+  color: hsla(180, 100%, 43.7%, 0.74);
+}
+.t2 {
+  color: hsl(188.5, 100%, 50%);
+}
+.fastweather-page-home-photo {
+  width: 1000px;
+  height: 438px;
+  background-image: url("src/assets/fastweather/weather.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/*responsive design*/
+/*max width 600px*/
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0px 0px 0px;
+  }
+  .main-logo {
+    margin: 0px 0px 10px 0px;
+    width: 200px;
+    height: 70px;
+  }
+  .sections {
+    width: 100%;
+  }
+  .sections nav {
+    width: 90%;
+  }
+  .sections nav a {
+    font-size: 18px;
+    margin-left: 5px;
+  }
+  .footer {
+    justify-content: center;
+  }
+  .footer div {
+    margin: 10px;
+  }
+  .presentation {
+    margin: 150px 0px 10px 0px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .text {
+    max-width: 90%;
+    margin: 0px 0px 20px 0px;
+    text-align: center;
+  }
+  .text h1 {
+    font-size: 32px;
+  }
+  .text p {
+    font-size: 20px;
+  }
+  .portfolio-photo {
+    margin: 0px;
+    width: 70vw;
+    height: 70vw;
+    min-width: unset;
+    min-height: unset;
+  }
+  .portfolio-photo:hover {
+    background-size: 100vw;
+  }
+  #projects {
+    padding: 30px 20px 0px 20px;
+  }
+  .projects-heading {
+    font-size: 32px;
+    text-align: center;
+    margin: 40px 0px 60px 0px;
+  }
+  .projectsList {
+    gap: 15px;
+  }
+  .project-container {
+    width: 90%;
+    height: 300px;
+  }
+  .h600 {
+    background-size: 80%;
+  }
+  .h800 {
+    background-size: 90%;
+  }
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 20px 40px 20px;
+  }
+  .marouane-image {
+    width: 90%;
+    height: auto;
+    max-width: unset;
+    max-height: unset;
+  }
+  .bio {
+    width: 90%;
+    font-size: 18px;
+    margin-top: 20px;
+  }
+}
